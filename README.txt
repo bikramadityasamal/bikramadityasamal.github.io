@@ -1,0 +1,25 @@
+# Bikramaditya Samal — Portfolio redesign
+
+## Files
+- `index.html` — page content, metadata, GA4 and structured data
+- `style.css` — responsive design, visual effects and motion
+- `script.js` — navigation, reveal effects, scroll state and GA4 events
+- `robots.txt` — crawler access rules, including OAI-SearchBot
+- `sitemap.xml` — canonical homepage URL
+
+## Deploy
+1. Keep `index.html`, `style.css`, `script.js`, `robots.txt`, and `sitemap.xml` in the GitHub Pages repository root.
+2. Keep your existing `assets/profile.jpg` and `assets/favicon.png` files in the `assets/` folder. The redesigned page still uses those exact paths.
+3. Keep the existing Google Analytics property and CV, LinkedIn, email, phone and WhatsApp destinations as supplied.
+4. Commit and push the files to the GitHub Pages branch.
+5. After deployment, verify the homepage, image, CV link, contact links, mobile menu and sitemap in a browser.
+
+## Search setup after deployment
+- Verify the domain in Google Search Console and submit `https://bikramadityasamal.github.io/sitemap.xml`.
+- Inspect the homepage URL and check indexing/canonical status.
+- Use Bing Webmaster Tools to verify the site and submit the sitemap there too.
+- Validate the JSON-LD with Schema Markup Validator and inspect the page with Google's Rich Results Test.
+- Check Core Web Vitals / PageSpeed Insights on a real deployed URL.
+
+## Important
+Search rankings and AI-search citations cannot be guaranteed. Crawler permission, structured data and metadata help discovery, but do not guarantee indexing or a particular position.

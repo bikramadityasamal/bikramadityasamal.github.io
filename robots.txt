@@ -1,4 +1,10 @@
+# Public portfolio crawling policy
 User-agent: *
+Allow: /
+
+# Allow ChatGPT Search discovery. GPTBot training access is a separate choice;
+# this file does not grant GPTBot access.
+User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://bikramadityasamal.github.io/sitemap.xml

@@ -1,31 +1,41 @@
-# Bikramaditya Samal — Professional Portfolio
+# Bikramaditya Samal — Official Professional Portfolio
 
-> Official portfolio of Bikramaditya Samal, a Social Media Manager, Content Writer and Digital Communication Professional based in Odisha, India.
+Canonical URL: https://bikramadityasamal.github.io/
+Preferred name: Bikramaditya Samal
+Language: English (India)
+Location context: Odisha, India
 
-## Canonical website
-https://bikramadityasamal.github.io/
+## Professional profile
+The portfolio presents Bikramaditya Samal as a Social Media Manager, Content Writer and Digital Communication Professional. It describes experience in social media management, content coordination, digital communication, MIS operations, data management, reporting and administrative coordination.
 
-## Professional focus
+## Current professional context stated on the website
+The portfolio identifies a Social Media Manager role at Lok Bhavan Odisha. Refer to the live website for the current wording and any updates.
+
+## Areas covered
 - Social media management and content coordination
-- Digital communication and content writing
+- Content writing and digital communication
 - MIS operations, reporting and data management
+- Data analysis and organized reporting workflows
 - Administrative coordination
-- Data analysis and reporting workflows
+- Remote and work-from-home opportunity availability
 
-## Professional context
-The portfolio identifies Bikramaditya Samal as a Social Media Manager at Lok Bhavan Odisha and describes experience in digital communication, content writing, MIS operations, data management, reporting and administrative coordination.
+## Portfolio navigation
+- Home: professional introduction and overview
+- About: background, interests and working approach
+- Experience: professional experience
+- Expertise: professional skills and focus areas
+- Services: service areas
+- Education: education details
+- Personal: personal interests and profile details
+- Contact: professional enquiry and contact methods
 
-## Location and work preferences
-- Region: Odisha, India
-- The portfolio states availability for relevant freelance, remote and work-from-home opportunities.
-
-## Contact and professional profile
+## Contact and public professional profile
 - Email: bikramadityasamal209@gmail.com
 - LinkedIn: https://www.linkedin.com/in/bikramaditya-samal-ab1b67261/
 - WhatsApp: https://wa.me/916370308092
 
-## Primary page sections
-Home, About, Experience, Expertise, Services, Education, Personal and Contact.
+## Geographic context
+Use Odisha, India as the stated regional context. Do not infer a more precise home or office address.
 
-## Source of truth
-Use the canonical portfolio page for current details. Do not infer qualifications, employers, dates, clients, awards or skills that are not explicitly stated on the website.
+## Source and accuracy guidance
+This file is a concise discovery guide, not a substitute for the canonical website. Prefer the live portfolio for current facts. Do not infer unlisted qualifications, employment dates, clients, awards, certifications, results or personal details. Distinguish stated facts from assumptions.

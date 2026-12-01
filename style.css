@@ -838,3 +838,92 @@ body::before{
     padding-block: 7px !important;
   }
 }
+
+
+/* V11 FINAL PHONE REFINEMENT — desktop/laptop rules remain unchanged. */
+@media (max-width: 600px) {
+  /* Give the fixed header more clearance so the portrait card's top label
+     is fully visible when the page opens at the top. */
+  .hero {
+    padding-top: calc(var(--header, 70px) + 72px) !important;
+  }
+  .hero-art {
+    margin-top: 8px !important;
+    min-height: 350px !important;
+  }
+  .portrait-frame {
+    transform: rotate(1deg) !important;
+  }
+
+  /* Compact hamburger control; keep three distinct horizontal strokes. */
+  .menu-toggle {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important;
+  }
+  .menu-toggle span {
+    width: 22px !important;
+    height: 2px !important;
+    min-height: 2px !important;
+    flex: 0 0 2px !important;
+  }
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(6px) rotate(45deg) !important;
+  }
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-6px) rotate(-45deg) !important;
+  }
+
+  /* Compact floating popup similar to the supplied reference:
+     content-sized height, centered, with visible space around the card. */
+  .site-header .nav-menu {
+    position: fixed !important;
+    top: calc(var(--header, 70px) + 8px) !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    width: min(300px, calc(100vw - 44px)) !important;
+    min-width: 0 !important;
+    max-width: 300px !important;
+    height: auto !important;
+    max-height: calc(100dvh - var(--header, 70px) - 28px) !important;
+    margin: 0 !important;
+    padding: 9px !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+    overflow-y: auto !important;
+    border: 1px solid rgba(154,123,255,.24) !important;
+    border-radius: 20px !important;
+    background: rgba(12,18,34,.97) !important;
+    box-shadow: 0 22px 60px rgba(0,0,0,.48) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+    z-index: 1300 !important;
+  }
+  .site-header .nav-link {
+    min-height: 39px !important;
+    padding: 8px 11px !important;
+    border-radius: 12px !important;
+    font-size: .9rem !important;
+  }
+  .site-header .nav-cta {
+    min-height: 41px !important;
+    margin-top: 3px !important;
+    padding: 9px 12px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Keep the compact popup centered even when JavaScript adds .active. */
+  .site-header .nav-menu.active {
+    transform: translateX(-50%) !important;
+  }
+}

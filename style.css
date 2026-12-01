@@ -928,30 +928,33 @@ body::before{
   }
 }
 
+/* ==========================================================
+   V12 FINAL TARGETED FIXES
+   Only the requested mobile menu / portrait and desktop badge
+   positioning are adjusted. Existing layout and effects remain.
+========================================================== */
 
-/* V12 — targeted final corrections from the latest phone screenshots. */
+/* Desktop and laptop: keep the availability badge fully below
+   the fixed header without changing the rest of the hero layout. */
+@media (min-width: 851px) {
+  .hero-copy {
+    transform: translateY(28px);
+  }
+}
+
+/* Phone: compact menu anchored to the hamburger's right edge,
+   matching the supplied floating-card reference. */
 @media (max-width: 600px) {
-  /* Keep the full portrait card, including its top identity strip, below
-     the fixed site header. */
-  .hero-art {
-    margin-top: 58px !important;
-    padding-top: 0 !important;
-  }
-  .portrait-frame {
-    margin-top: 0 !important;
-  }
-
-  /* A compact centered menu card, not a full-width drawer. The ID selector
-     deliberately overrides older full-width mobile navigation rules. */
-  #navMenu,
-  #navMenu.active {
+  .site-header .nav-menu {
     position: fixed !important;
     top: calc(var(--header, 70px) + 8px) !important;
-    left: 50% !important;
-    right: auto !important;
-    width: min(430px, calc(100vw - 40px)) !important;
+    left: auto !important;
+    right: 12px !important;
+    transform: translateY(-8px) scale(.98) !important;
+    transform-origin: top right !important;
+    width: min(300px, calc(100vw - 24px)) !important;
     min-width: 0 !important;
-    max-width: 430px !important;
+    max-width: 300px !important;
     height: auto !important;
     max-height: calc(100dvh - var(--header, 70px) - 24px) !important;
     margin: 0 !important;
@@ -959,55 +962,132 @@ body::before{
     box-sizing: border-box !important;
     display: flex !important;
     flex-direction: column !important;
+    align-items: stretch !important;
     gap: 3px !important;
     overflow-y: auto !important;
-    border: 1px solid rgba(154,123,255,.28) !important;
+    border: 1px solid rgba(109,145,255,.42) !important;
     border-radius: 20px !important;
     background: rgba(12,18,34,.97) !important;
     box-shadow: 0 22px 60px rgba(0,0,0,.48) !important;
     backdrop-filter: blur(18px) !important;
     -webkit-backdrop-filter: blur(18px) !important;
-    z-index: 1400 !important;
+    z-index: 1300 !important;
   }
-  #navMenu.active {
-    transform: translateX(-50%) !important;
+  .site-header .nav-menu.active {
+    transform: translateY(0) scale(1) !important;
   }
-  #navMenu .nav-link {
-    width: 100% !important;
-    min-height: 40px !important;
-    padding: 8px 11px !important;
-    box-sizing: border-box !important;
-    border-radius: 12px !important;
-    font-size: .9rem !important;
+  .site-header .nav-link {
+    min-height: 43px !important;
+    padding: 9px 12px !important;
+    border-radius: 11px !important;
+    font-size: .91rem !important;
   }
-  #navMenu .nav-cta {
-    min-height: 41px !important;
+  .site-header .nav-cta {
+    min-height: 42px !important;
     margin-top: 3px !important;
     padding: 9px 12px !important;
   }
 
-  /* Keep animated social/section decorations from appearing on top of
-     navigation labels while the menu is open. */
-  body:has(#navMenu.active) .hero .section-floaters {
-    visibility: hidden !important;
+  /* Raise the portrait slightly and give its complete frame enough
+     room below the fixed header; keep the hero compact. */
+  .hero {
+    padding-top: calc(var(--header, 70px) + 34px) !important;
+    padding-bottom: 58px !important;
+  }
+  .hero-art {
+    min-height: 365px !important;
+    margin-top: 0 !important;
+  }
+  .portrait-frame {
+    width: min(84%, 300px) !important;
+    transform: rotate(1deg) !important;
   }
 }
 
-/* V12 — keep hero decoration behind the hero copy on desktop too, without
-   changing the desktop grid, typography, portrait size or navigation. */
-.hero .section-floaters {
-  z-index: 1 !important;
-}
-.hero .container,
-.hero .hero-copy {
-  position: relative;
-  z-index: 3 !important;
+/* V14 — ONLY the two requested phone refinements.
+   Desktop/tablet layout, SEO, GEO, animations and other sections are untouched. */
+@media (max-width: 600px) {
+  /* Remove the oversized blank area between the fixed header and portrait. */
+  .hero {
+    padding-top: calc(var(--header, 70px) + 6px) !important;
+    padding-bottom: 52px !important;
+  }
+  .hero-art {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    min-height: 0 !important;
+  }
+  .portrait-frame {
+    margin-top: 0 !important;
+  }
+
+  /* Small dropdown directly below the hamburger, aligned to the right edge.
+     Width is content-sized like the supplied reference, not a wide drawer. */
+  #navMenu,
+  #navMenu.active {
+    position: fixed !important;
+    top: calc(var(--header, 70px) + 7px) !important;
+    left: auto !important;
+    right: 12px !important;
+    width: 174px !important;
+    min-width: 0 !important;
+    max-width: calc(100vw - 24px) !important;
+    height: auto !important;
+    max-height: calc(100dvh - var(--header, 70px) - 18px) !important;
+    margin: 0 !important;
+    padding: 7px !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 2px !important;
+    overflow-y: auto !important;
+    border: 1px solid rgba(109,145,255,.42) !important;
+    border-radius: 16px !important;
+    background: rgba(12,18,34,.98) !important;
+    box-shadow: 0 16px 42px rgba(0,0,0,.46) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    transform: translateY(-7px) scale(.98) !important;
+    transform-origin: top right !important;
+    z-index: 1400 !important;
+  }
+  #navMenu.active {
+    transform: translateY(0) scale(1) !important;
+  }
+  #navMenu .nav-link {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-height: 32px !important;
+    padding: 6px 8px !important;
+    box-sizing: border-box !important;
+    border-radius: 9px !important;
+    font-size: .78rem !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+  }
+  #navMenu .nav-link > i {
+    flex: 0 0 15px !important;
+    width: 15px !important;
+    font-size: .82rem !important;
+    text-align: center !important;
+  }
+  #navMenu .nav-cta {
+    justify-content: center !important;
+    min-height: 34px !important;
+    margin-top: 2px !important;
+    padding: 7px 8px !important;
+  }
 }
 
-/* V13 targeted desktop fix: keep the availability badge clear of the fixed header.
-   Mobile rules and all other desktop styling remain unchanged. */
-@media (min-width: 901px) {
-  .hero-copy > .status-pill {
-    margin-top: 44px !important;
+/* V16 DESKTOP/LAPTOP SPACING FIX — reduce the oversized blank area
+   below the fixed header while keeping every hero element visible.
+   Phone-specific V14 spacing and compact menu rules remain untouched. */
+@media (min-width: 851px) {
+  .hero {
+    padding-top: calc(var(--header, 78px) + 40px) !important;
   }
 }

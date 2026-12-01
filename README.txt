@@ -1,4 +1,4 @@
-# Bikramaditya Samal — Portfolio redesign
+# Bikramaditya Samal — Portfolio redesign (V16)
 
 ## Files
 - `index.html` — page content, metadata, GA4 and structured data
@@ -20,6 +20,11 @@
 - Use Bing Webmaster Tools to verify the site and submit the sitemap there too.
 - Validate the JSON-LD with Schema Markup Validator and inspect the page with Google's Rich Results Test.
 - Check Core Web Vitals / PageSpeed Insights on a real deployed URL.
+
+## V16 layout note
+- Reduced only the desktop/laptop hero top spacing below the fixed header.
+- Mobile-specific hero spacing and compact popup menu rules are unchanged.
+- Existing assets/profile.jpg and assets/favicon.png must remain in the repository.
 
 ## Important
 Search rankings and AI-search citations cannot be guaranteed. Crawler permission, structured data and metadata help discovery, but do not guarantee indexing or a particular position.

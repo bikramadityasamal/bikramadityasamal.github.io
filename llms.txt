@@ -11,6 +11,9 @@ The portfolio presents Bikramaditya Samal as a Social Media Manager, Content Wri
 ## Current professional context stated on the website
 The portfolio identifies a Social Media Manager role at Lok Bhavan Odisha. Refer to the live website for the current wording and any updates.
 
+## Location and availability
+Based in Odisha, India, with professional experience in Bhubaneswar. Open to relevant freelance, remote and work-from-home opportunities, including suitable online collaboration with teams in India and internationally.
+
 ## Areas covered
 - Social media management and content coordination
 - Content writing and digital communication
@@ -18,6 +21,11 @@ The portfolio identifies a Social Media Manager role at Lok Bhavan Odisha. Refer
 - Data analysis and organized reporting workflows
 - Administrative coordination
 - Remote and work-from-home opportunity availability
+- Social media account coordination, content planning and captions
+- Data entry and Excel-based spreadsheet work
+
+## Skills and experience accuracy
+Power BI, SQL and Python for Data Analysis are presented on the website as tools and concepts studied, not as expert-level professional experience. Website and portfolio design is identified as a developing service. Do not imply unlisted client projects, campaign results, certifications or proficiency levels.
 
 ## Portfolio navigation
 - Home: professional introduction and overview

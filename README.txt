@@ -1,4 +1,4 @@
-# Bikramaditya Samal — Portfolio redesign (V16)
+# Bikramaditya Samal — Portfolio redesign (V17 — SEO content update)
 
 ## Files
 - `index.html` — page content, metadata, GA4 and structured data
@@ -28,3 +28,17 @@
 
 ## Important
 Search rankings and AI-search citations cannot be guaranteed. Crawler permission, structured data and metadata help discovery, but do not guarantee indexing or a particular position.
+
+
+## V17 SEO content updates
+- Refined page title, meta description and social-sharing descriptions around the actual professional focus areas.
+- Added visible location and remote-collaboration context for Odisha, India and suitable international remote work.
+- Added concise answers about location, availability, work areas and project enquiries.
+- Kept developing skills clearly distinguished from established professional experience.
+- Did not invent project case studies, client names, performance metrics or additional qualifications.
+- Added responsive styling for the new SEO information panels; existing layout and interactions are retained.
+
+## Before publishing
+- Keep the existing `assets/profile.jpg` and `assets/favicon.png` in the repository's `assets/` folder. They were not included in the supplied V16 ZIP.
+- Confirm all public contact details and the CV download link are still correct before deployment.
+- After publishing, submit the sitemap and inspect the live URL in Google Search Console and Bing Webmaster Tools.

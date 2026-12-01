@@ -1,5 +1,7 @@
 # Bikramaditya Samal — Official Professional Portfolio
 
+Mobile navigation and portrait layout refinement: December 2026 (V12).
+
 Canonical URL: https://bikramadityasamal.github.io/
 Preferred name: Bikramaditya Samal
 Language: English (India)

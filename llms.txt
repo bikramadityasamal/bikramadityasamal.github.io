@@ -3,47 +3,61 @@
 Canonical URL: https://bikramadityasamal.github.io/
 Preferred name: Bikramaditya Samal
 Language: English (India)
-Location context: Odisha, India
+Base location: Bhadrak, Odisha, India
+Professional work location: Bhubaneswar, Odisha, India
+Target audience: Recruiters, employers and clients internationally
+Work preference: Open to suitable remote, freelance and work-from-home opportunities worldwide; availability and eligibility depend on role requirements.
 
 ## Professional profile
-The portfolio presents Bikramaditya Samal as a Social Media Manager, Content Writer and Digital Communication Professional. It describes experience in social media management, content coordination, digital communication, MIS operations, data management, reporting and administrative coordination.
+Bikramaditya Samal is a data analytics and MIS professional with experience in business reporting, business intelligence, digital campaign management, institutional communication and office operations. His current role is Social Media Manager at Lok Bhavan Odisha, Bhubaneswar.
 
-## Current professional context stated on the website
-The portfolio identifies a Social Media Manager role at Lok Bhavan Odisha. Refer to the live website for the current wording and any updates.
+## Core skills listed in the CV
+- Python Core, Pandas, NumPy and data cleaning
+- MySQL and SQL queries, including SELECT, WHERE, GROUP BY, joins and subqueries
+- Power BI, Power Query, data modeling, interactive dashboards and KPI reporting
+- Advanced Excel, advanced formulas, Pivot Tables, VLOOKUP and XLOOKUP
+- Meta Ads, Google Ads, audience filtering and segmentation, campaign planning and budget monitoring
+- Campaign analytics: reach, impressions, engagement, CTR, CPC, CPM, leads and video views
+- Google Analytics, Facebook, Instagram, YouTube and X
+- Creative planning, ad copywriting, influencer marketing, Microsoft Word, PowerPoint and Git
+
+## Professional experience
+- Lok Bhavan Odisha, Bhubaneswar — Social Media Manager — 29 August 2025 to Present.
+- Atreya Associates — MIS Manager — 06 June 2024 to 27 August 2025.
+- Mandate Mantra — Social Media Manager (part-time / parallel assignment) — 06 June 2024 to 27 August 2025.
+- Office of the Member of Parliament, Bhubaneswar — Office Executive — 01 July 2022 to 06 June 2024.
+- Office of the Member of Parliament, Bhubaneswar — Data Entry Specialist — 01 January 2020 to 01 July 2022.
+
+## Selected projects
+1. Business Decision-Making Analytics Dashboard.
+2. Parliamentary Office Data Management & Analytics.
+3. North Bhubaneswar Constituency Development Monitoring.
+4. Digital Campaign Analytics.
+5. Social Media Performance Analytics.
+
+## Reported achievements
+The CV reports 50+ digital campaigns managed, 30+ dashboards and reporting outputs developed, monthly advertising budgets of approximately ₹50,000–₹1,00,000 monitored, coordination of a 10-member team, and digital communication support for five political leaders. These are CV-reported figures.
+
+## Education
+- B.Com, Accounting Honours — Fakir Mohan University — 2024.
+- Higher Secondary, Commerce — CHSE Odisha — 2021.
+- Secondary Education — BSE Odisha — 2019.
+
+## Certifications and training
+- Python Full Stack with Data Analytics — QSpiders — course completed in 2026; certificate pending.
+- Excel Fundamentals: Formulas for Finance — Corporate Finance Institute — 2023.
+- Financial Modeling & Analysis — Digital Adda — 2023.
+- Fundamentals of Digital Marketing — Google Digital Garage — 2023.
+- Cyber Hygiene Practices — MeitY, Government of India — 2023.
+- Banking and Finance — Lingaya's Lalita Devi Institute of Management and Sciences — 2023.
 
 ## Location and availability
-Based in Odisha, India, with professional experience in Bhubaneswar. Open to relevant freelance, remote and work-from-home opportunities, including suitable online collaboration with teams in India and internationally.
+Based in Bhadrak, Odisha, India, with professional experience in Bhubaneswar. Open to relevant freelance, remote and work-from-home opportunities.
 
-## Areas covered
-- Social media management and content coordination
-- Content writing and digital communication
-- MIS operations, reporting and data management
-- Data analysis and organized reporting workflows
-- Administrative coordination
-- Remote and work-from-home opportunity availability
-- Social media account coordination, content planning and captions
-- Data entry and Excel-based spreadsheet work
-
-## Skills and experience accuracy
-Power BI, SQL and Python for Data Analysis are presented on the website as tools and concepts studied, not as expert-level professional experience. Website and portfolio design is identified as a developing service. Do not imply unlisted client projects, campaign results, certifications or proficiency levels.
-
-## Portfolio navigation
-- Home: professional introduction and overview
-- About: background, interests and working approach
-- Experience: professional experience
-- Expertise: professional skills and focus areas
-- Services: service areas
-- Education: education details
-- Personal: personal interests and profile details
-- Contact: professional enquiry and contact methods
-
-## Contact and public professional profile
+## Public professional contact
 - Email: bikramadityasamal209@gmail.com
 - LinkedIn: https://www.linkedin.com/in/bikramaditya-samal-ab1b67261/
 - WhatsApp: https://wa.me/916370308092
 
-## Geographic context
-Use Odisha, India as the stated regional context. Do not infer a more precise home or office address.
-
-## Source and accuracy guidance
-This file is a concise discovery guide, not a substitute for the canonical website. Prefer the live portfolio for current facts. Do not infer unlisted qualifications, employment dates, clients, awards, certifications, results or personal details. Distinguish stated facts from assumptions.
+## Geographic and factual accuracy
+Use Bhadrak, Odisha, India as the stated base location and Bhubaneswar, Odisha as a professional work location. Do not infer a street address or coordinates. Do not add unsupported client names, awards, certifications, qualifications, performance results or proficiency claims. The QSpiders course is completed, but its certificate is pending.
